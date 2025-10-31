@@ -14,7 +14,7 @@ Welcome to the **Echelon Dev Society** landing page project! This project is a r
 ## 🚀 Live Demo
 
 Check out the live version of the landing page here:  
-[https://eds-cdgi-club.netlify.app/]
+[https://eds-webpage.netlify.app/]
 
 ## 🛠️ Technologies Used
 
