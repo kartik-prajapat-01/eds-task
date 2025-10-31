@@ -4,11 +4,12 @@ Welcome to the **Echelon Dev Society** landing page project! This project is a r
 
 ## 🌟 Features
 
-- **Responsive Navbar**: Easy navigation to different sections of the page.
-- **About Section**: Brief information about the Echelon Dev Society.
-- **Team Members**: Highlighting the key members of the society.
-- **Events**: Information about past and upcoming events.
-- **Footer**: Contact details and social media links.
+- **Responsive Navbar**: Easy navigation to different sections of the page.  
+- **About Section**: Brief information about the Echelon Dev Society.  
+- **Team Members**: Highlighting the key members of the society.  
+- **Events**: Information about past and upcoming events.  
+- **Dark Mode**: Seamless toggle between light and dark themes for enhanced user experience.  
+- **Footer**: Contact details and social media links.  
 
 ## 🚀 Live Demo
 
@@ -17,8 +18,6 @@ Check out the live version of the landing page here:
 
 ## 🛠️ Technologies Used
 
-- **React with TypeScript**: For building a robust and scalable frontend.
-- **Tailwind CSS**: For rapid and responsive UI development.
-- **Netlify**: For deployment and hosting.
-
-
+- **React with TypeScript**: For building a robust and scalable frontend.  
+- **Tailwind CSS**: For rapid and responsive UI development.  
+- **Netlify**: For deployment and hosting.  
